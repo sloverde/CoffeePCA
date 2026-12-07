@@ -9,10 +9,15 @@ No coding experience needed: students run cells and change a word or two. Everyt
 
 ## Open the notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sloverde/CoffeePCA/blob/main/Coffee_and_PCA.ipynb)
+| Notebook | Open in Colab | What it finds | Course connection |
+|---|---|---|---|
+| **Coffee & PCA** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sloverde/CoffeePCA/blob/main/Coffee_and_PCA.ipynb) | A PCA map of 24 medicines, and which one is caffeine's closest chemical twin | CHM 230 preview: descriptors, fingerprints, similarity search and PCA |
 
-> While this repository is **private**, the badge only works for people signed in to Colab with a GitHub account that has access.
-> Make the repository public (or upload the notebook to Colab directly) before the event.
+Click the badge. Or, in Google Colab, choose File → Open notebook → GitHub and paste the
+address of this repository. To keep your own copy, use File → Save a copy in Drive.
+
+> While this repository is **private**, the badge only opens for people signed in to Colab with a GitHub account that has access.
+> Make the repository public before the event so everyone can open it.
 
 ## What students do (about 45 minutes)
 
@@ -35,6 +40,16 @@ No coding experience needed: students run cells and change a word or two. Everyt
 | `INSTRUCTOR_NOTES.md` | Run of show, answers and troubleshooting |
 | `flyer.png` | Sample event flyer |
 | `chemical_space_map.png` | The PCA map students will make |
+
+## Running outside Colab
+
+Colab only needs RDKit, which the first cell installs. To run it locally instead:
+
+```
+pip install rdkit numpy pandas scikit-learn matplotlib plotly jupyter
+```
+
+then open the notebook in Jupyter from the top folder of this repository.
 
 ## Credits
 
