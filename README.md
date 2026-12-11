@@ -5,6 +5,8 @@ and a taste of **CHM 230, Introduction to Computational Chemistry with Artificia
 
 No coding experience needed: students run cells and change a word or two. Everything runs in Colab, so it works in person or on Zoom.
 
+**Event:** Monday, February 8, 2027, 3:00 PM Eastern, with the CSI Chemistry Club. The Zoom link and QR code are on the flyer below.
+
 ![Sample flyer](flyer.png)
 
 ## Open the notebook
@@ -13,11 +15,9 @@ No coding experience needed: students run cells and change a word or two. Everyt
 |---|---|---|---|
 | **Coffee & PCA** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sloverde/CoffeePCA/blob/main/Coffee_and_PCA.ipynb) | A PCA map of 24 medicines, and which one is caffeine's closest chemical twin | CHM 230 preview: descriptors, fingerprints, similarity search and PCA |
 
-Click the badge. Or, in Google Colab, choose File → Open notebook → GitHub and paste the
+Click the badge (no sign-in needed to view; sign in to Google to run it). Or, in Google Colab, choose File → Open notebook → GitHub and paste the
 address of this repository. To keep your own copy, use File → Save a copy in Drive.
 
-> While this repository is **private**, the badge only opens for people signed in to Colab with a GitHub account that has access.
-> Make the repository public before the event so everyone can open it.
 
 ## What students do (about 45 minutes)
 

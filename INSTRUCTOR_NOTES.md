@@ -1,7 +1,8 @@
 # Instructor notes: Coffee & PCA
 
 ## Before the event
-- Make the repo public (or upload `Coffee_and_PCA.ipynb` to a shared Google Drive folder) so the Colab link works for everyone.
+- The repo is public, so the Open in Colab link works for everyone without a GitHub account.
+- Zoom: Monday, Feb 8, 2027, 3:00 PM Eastern, meeting ID 829 1073 6513 (link, passcode and QR code are on the flyer).
 - Run the notebook once in Colab yourself the morning of the event (Runtime → Run all) to warm up the RDKit install.
 - Put a short link or QR code to the notebook on the screen (or in the Zoom chat) and on the flyer.
 - In person: teams of 3 to 4, at least one laptop per team. On Zoom: use breakout rooms of 3 to 4 for the challenge, and have each team post its guess in the chat.
