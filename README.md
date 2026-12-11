@@ -5,7 +5,7 @@ and a taste of **CHM 230, Introduction to Computational Chemistry with Artificia
 
 No coding experience needed: students run cells and change a word or two. Everything runs in Colab, so it works in person or on Zoom.
 
-**Event:** Monday, February 8, 2027, 3:00 PM Eastern, with the CSI Chemistry Club. The Zoom link and QR code are on the flyer below.
+**Event:** Friday, January 8, 2027, 3:00 PM Eastern, with the CSI Chemistry Club. The Zoom link and QR code are on the flyer below.
 
 ![Sample flyer](flyer.png)
 
